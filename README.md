@@ -1,7 +1,7 @@
 # devkit-cli
 
 [![CI](https://github.com/Br8ny/devkit-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/Br8ny/devkit-cli/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 A small, **zero-dependency** command line utility belt for everyday developer tasks. No `jq`, no `openssl`, no third-party packages — just Python's standard library and six tools you actually reach for.
@@ -91,7 +91,7 @@ python -m unittest discover -s tests -v
 python -m compileall -q devkit tests
 ```
 
-CI runs the same two commands on Python 3.9 through 3.13.
+CI runs the same two commands on Python 3.10 through 3.13.
 
 ## Limitations
 

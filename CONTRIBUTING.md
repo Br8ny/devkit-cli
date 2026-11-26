@@ -23,7 +23,7 @@ python -m unittest discover -s tests -v
 python -m compileall -q devkit tests
 ```
 
-CI runs the same checks on Python 3.9–3.13. Commit messages follow Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
+CI runs the same checks on Python 3.10–3.13. Commit messages follow Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
 
 ## Adding a command
 

@@ -7,7 +7,7 @@ name = "devkit-cli"
 version = "1.0.0"
 description = "A zero-dependency CLI utility belt for everyday developer tasks"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Br8ny" }]
 keywords = ["cli", "utilities", "developer-tools", "uuid", "hash", "base64", "json", "password", "slug"]
